@@ -1,0 +1,12 @@
+[
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.pachydermindustries.cutcast",
+      "sha256_cert_fingerprints": [
+        "D3:1B:6C:9D:6D:B8:EC:EA:F6:2F:6B:D2:0E:EC:8A:DA:AE:18:2D:EB:1A:47:E4:FB:31:28:75:D4:39:DB:F6:F9"
+      ]
+    }
+  }
+]
